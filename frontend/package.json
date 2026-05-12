@@ -1,0 +1,40 @@
+{
+  "name": "shopsphere-frontend",
+  "version": "1.0.0",
+  "description": "ShopSphere - Intelligent Retail Assistant Frontend",
+  "private": true,
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "axios": "^1.6.0",
+    "react-markdown": "^8.0.7",
+    "react-icons": "^4.12.0",
+    "tailwindcss": "^3.3.0"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "dev": "vite",
+    "dev:build": "vite build"
+  },
+  "devDependencies": {
+    "react-scripts": "5.0.1",
+    "vite": "^4.5.0",
+    "@vitejs/plugin-react": "^4.0.0"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "overrides": {
+  "react-refresh": "0.11.0"
+  }
+}

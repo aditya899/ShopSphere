@@ -1,0 +1,22 @@
+# Core LLM & Agents
+langchain
+langchain-core
+langchain-community
+# langchain-google-genai
+langgraph
+langchain_groq
+
+# API Framework
+fastapi
+uvicorn
+
+# Search Tools
+tavily-python
+
+# Environment
+python-dotenv
+pydantic
+
+# Utilities
+requests
+aiohttp
