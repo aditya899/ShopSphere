@@ -288,7 +288,7 @@ This project is initialized with Rosetta MCP for context management.
 {
   "servers": {
     "Rosetta": {
-      "url": "https://rosetta.evergreen.gcp.griddynamics.net/mcp"
+      "url": "https://rosetta.xyz.cloud.company.net/mcp"
     }
   }
 }
