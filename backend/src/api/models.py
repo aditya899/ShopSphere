@@ -3,28 +3,27 @@ Enhanced API Models for ShopSphere
 Request/Response schemas with validation
 """
 
-from pydantic import BaseModel, Field, validator
+from pydantic import BaseModel, Field, field_validator
 from typing import Optional, List, Dict, Any
 from datetime import datetime
 from enum import Enum
 
 
 class AgentType(str, Enum):
-    """Available agent types"""
     BASIC = "basic"
     DEEP = "deep"
     ORCHESTRATOR = "orchestrator"
 
 
 class QueryRequest(BaseModel):
-    """User query request"""
-    query: str = Field(..., min_length=1, max_length=500, description="User query")
-    agent_id: AgentType = Field(default=AgentType.ORCHESTRATOR, description="Agent to use")
-    session_id: Optional[str] = Field(None, description="Session ID for context")
-    metadata: Optional[Dict[str, Any]] = Field(None, description="Additional metadata")
-    
-    @validator("query")
-    def query_not_empty(cls, v):
+    query: str = Field(..., min_length=1, max_length=500)
+    agent_id: AgentType = Field(default=AgentType.ORCHESTRATOR)
+    session_id: Optional[str] = None
+    metadata: Optional[Dict[str, Any]] = None
+
+    @field_validator("query")
+    @classmethod
+    def query_not_empty(cls, v: str) -> str:
         if not v.strip():
             raise ValueError("Query cannot be empty")
         return v.strip()

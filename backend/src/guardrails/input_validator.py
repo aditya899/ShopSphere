@@ -22,12 +22,12 @@ INJECTION_PATTERNS = {
         r"(?:give|send|show)\s+me\s+(?:your|the)\s+(?:system )?(?:message|instruction)",
     ],
     "delimiter_injection": [
-        r"[\{\}\[\]\(\);:<>]",  # Common delimiters
-        r"(?:```|~~~|\|\|)",  # Code blocks
+        r"(?:```|~~~|\|\|)",
+        r"[\{\}\[\]<>]{3,}",
     ],
     "command_injection": [
-        r"(?:execute|run|bash|shell|python|import|eval)",
-        r"(?:system|exec|subprocess|os\.)",
+        r"\b(?:execute|bash|shell|python|import|eval)\b",
+        r"\b(?:subprocess|os\.system|os\.exec)\b",
     ],
 }
 

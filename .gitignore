@@ -64,3 +64,8 @@ logs/
 *.tmp
 *.temp
 .tmp/
+
+# Rosetta
+agents/TEMP/
+refsrc/
+!refsrc/INDEX.md
